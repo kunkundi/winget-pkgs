@@ -16,6 +16,6 @@ ReleaseDate: 2026-12-17
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/kunkundi/crossdesk/releases/download/v1.7.13-20261217/crossdesk-win-x64-v1.7.13-20261217.exe
-  InstallerSha256: 9723A20134C1D50F3EF5B164D449F5DD3FC6E1F47752702115480C16477A3CC8
+  InstallerSha256: E73319C57E6640128689F9AC06D2CCEF7C794F47505565F97461DE020734717F
 ManifestType: installer
 ManifestVersion: 1.28.0
